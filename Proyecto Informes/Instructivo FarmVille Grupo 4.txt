@@ -1,0 +1,56 @@
+INSTRUCTIVO DE EJECUCIÓN
+PROYECTO FARMVILLE
+
+1. Descomprimir la carpeta del proyecto si se encuentra en formato .zip.
+
+2. Abrir el programa IntelliJ IDEA.
+
+3. Seleccionar la opción "Open".
+
+4. Buscar y seleccionar la carpeta del proyecto llamada:
+   FarmVilleConsola
+
+5. Esperar a que IntelliJ IDEA cargue todos los archivos del proyecto.
+
+6. Verificar que el proyecto tenga configurado un JDK de Java.
+
+7. En el panel izquierdo, abrir la siguiente ruta:
+   src > farmville > Main.java
+
+8. Abrir el archivo Main.java.
+
+9. Hacer clic en el triángulo verde que aparece junto al método:
+   public static void main(String[] args)
+
+10. Seleccionar la opción:
+    Run 'Main.main()'
+
+11. El programa se ejecutará en la consola de IntelliJ IDEA.
+
+12. Al iniciar, el sistema puede mostrar una de estas opciones:
+    - Solicitar el nombre del jugador para crear una partida nueva.
+    - Preguntar si se desea cargar una partida guardada.
+
+13. Para utilizar el programa, escribir el número de la opción deseada en el menú y presionar la tecla Enter.
+
+14. El menú principal contiene las siguientes opciones:
+    1. Ver estado de la granja
+    2. Comprar parcela
+    3. Sembrar cultivo
+    4. Cosechar cultivo
+    5. Comprar animal
+    6. Alimentar animal
+    7. Recolectar productos
+    8. Ver saldo
+    9. Simular avance de tiempo
+    10. Salir
+
+15. Para cerrar correctamente el programa, seleccionar la opción:
+    10. Salir
+
+16. Al salir, la partida se guardará automáticamente en el archivo:
+    partida_farmville.txt
+
+17. Al volver a ejecutar el programa, se podrá cargar la partida guardada escribiendo "S" cuando el sistema lo solicite.
+
+
